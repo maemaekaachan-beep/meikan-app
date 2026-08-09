@@ -1,0 +1,35 @@
+{
+  "name": "名鑑",
+  "short_name": "名鑑",
+  "description": "画数に宿る、名の運勢を読み解く姓名鑑定アプリ",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#EFE7D6",
+  "theme_color": "#AE3428",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
